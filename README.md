@@ -2,6 +2,9 @@
 
 A Jetpack Compose Android app with AI assistant (Gemini), text-to-speech, speech-to-text, and smart home monitoring/controls.
 
+## Download
+- Get the latest APK from GitHub Releases: [Latest Release](https://github.com/Moaaz-Aboualyan/VerdeHome/releases/latest)
+
 ## Prerequisites
 - Android Studio (Giraffe or newer) with Android SDK 24+ and Build Tools
 - JDK 11
